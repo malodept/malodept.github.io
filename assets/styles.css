@@ -181,3 +181,10 @@ figcaption {font-size:12px;color:var(--muted);line-height:1.5;margin-top:7px;}
 
 /* Plain academic project typography. */
 .profile-links a+a,.site-footer span:last-child a+a{margin-left:14px}.project-teaser{margin:22px 0 28px}.project-teaser figcaption{font-size:13px;color:#555;line-height:1.55}.project-jump{border:0;padding:0;margin:18px 0 22px;gap:8px 18px}.project-body .project-section h2{font:normal 21px/1.35 Georgia,serif;border:0;padding:0;margin:29px 0 12px}.project-pair{display:block;margin:12px 0}.project-insight{padding:0;background:none;border:0;height:auto;margin:0 0 12px}.project-insight strong{color:inherit}.project-body .project-insight p{font-size:15px;margin:3px 0 0;line-height:1.7}
+
+/* Keep scientific plots legible at narrow viewport widths. */
+.figure-scroll{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+.research-figure .figure-scroll>svg{display:block;width:100%;height:auto}
+.figure-scroll:focus-visible{outline:2px solid #426f85;outline-offset:3px}
+.math-line{margin:1.15em 0;padding:.65em 0;text-align:center;font:1.08rem/1.65 Georgia,"Times New Roman",serif;overflow-x:auto}
+@media(max-width:540px){.research-figure .figure-scroll>svg{min-width:500px}.project-links{flex-wrap:wrap}.math-line{font-size:1rem;text-align:left}}
