@@ -13,7 +13,7 @@ a:focus-visible {outline: 2px solid var(--blue); outline-offset: 3px;}
 .site-nav {display:flex; gap:22px; font-size:14px; white-space:nowrap; align-items:center; }
 .site-nav a {color:#4e5a66; padding:2px 0 8px; }
 .site-nav a:hover {color:var(--blue)}
-.site-nav a[aria-current="page"] {color:var(--blue); border-bottom:1.5px solid var(--blue); font-weight:550;}
+.site-nav a[aria-current="page"], .site-nav a[aria-current="location"] {color:var(--blue); border-bottom:1.5px solid var(--blue); font-weight:550;}
 main {min-height:300px;}
 .intro-grid {display:grid; grid-template-columns:minmax(0,1fr) 184px; gap:46px; align-items:start; margin:0 0 41px;}
 .kicker {font-size:12px; font-weight:600; letter-spacing:.07em; color:#69747b; text-transform:uppercase; margin:0 0 14px;}
@@ -141,3 +141,10 @@ figcaption {font-size:12px;color:var(--muted);line-height:1.5;margin-top:7px;}
 .print-link:focus-visible {outline:2px solid var(--blue);}
 @media(max-width:490px){.intro-grid{display:flex;flex-direction:column;gap:20px}.profile-wrap{order:-1;align-self:center;width:126px;min-height:auto;margin:0}.profile-image{width:126px;height:151px}.intro-copy{width:100%}.site-nav{gap:18px;flex-wrap:wrap}.site-footer{flex-wrap:wrap}}
 @media print { @page {size:A4;margin:15mm} body{font-size:10.5pt;line-height:1.35;color:#111}.wrap{max-width:none;padding:0}.site-nav,.site-footer,.print-link,.simple-links{display:none!important}.site-header{margin:0 0 12px;padding:0 0 7px}.brand{font-size:24pt}.page-title{font-size:18pt}.group-label{margin:16px 0 5px;color:#333}.timeline-row{padding:7px 0;break-inside:avoid}.timeline-row .desc,.timeline-row .date{font-size:10pt}.timeline-row p{margin:4px 0}.page-intro{margin-bottom:8px}a{color:#111}p{margin:5px 0}h2,h3{break-after:avoid}}
+
+/* Consistent navigation on every page, including legacy URLs. */
+.site-header { align-items:baseline; }
+.site-nav { gap:18px; flex-wrap:wrap; justify-content:flex-end; white-space:normal; }
+.site-nav a { white-space:nowrap; }
+@media(max-width:760px){ .site-header {display:block;} .site-nav {margin-top:17px;justify-content:flex-start;gap:8px 18px;overflow:visible;} }
+@media(max-width:490px){ .site-nav {gap:6px 15px;} .site-nav a {padding-bottom:5px;} }
