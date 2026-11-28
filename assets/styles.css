@@ -129,3 +129,15 @@ figcaption {font-size:12px;color:var(--muted);line-height:1.5;margin-top:7px;}
 .profile-links span { color:#a0a7ad; margin:0 4px; }
 .intro-copy .home-email { font-size:14px; line-height:1.5; margin:10px 0 0; overflow-wrap:anywhere; }
 @media(max-width:490px){ .profile-caption {font-size:10px;} .profile-links {font-size:12px;} .profile-links span {margin:0 2px;} .intro-copy .home-email {font-size:13px;} }
+
+/* Editorial refinements: compact home, personal page and printable CV. */
+.home-research p,.personal-section p {font-size:15px;line-height:1.72;margin:8px 0 13px;}
+.home-research {margin-top:18px;}
+.personal-section {max-width:720px;margin:27px 0;}
+.concept-figure {max-width:650px;margin:22px 0;}
+.concept-figure svg {display:block;width:100%;height:auto;}
+.print-link {font:inherit;color:var(--blue);border:0;padding:0;background:none;cursor:pointer;}
+.print-link:hover {text-decoration:underline;}
+.print-link:focus-visible {outline:2px solid var(--blue);}
+@media(max-width:490px){.intro-grid{display:flex;flex-direction:column;gap:20px}.profile-wrap{order:-1;align-self:center;width:126px;min-height:auto;margin:0}.profile-image{width:126px;height:151px}.intro-copy{width:100%}.site-nav{gap:18px;flex-wrap:wrap}.site-footer{flex-wrap:wrap}}
+@media print { @page {size:A4;margin:15mm} body{font-size:10.5pt;line-height:1.35;color:#111}.wrap{max-width:none;padding:0}.site-nav,.site-footer,.print-link,.simple-links{display:none!important}.site-header{margin:0 0 12px;padding:0 0 7px}.brand{font-size:24pt}.page-title{font-size:18pt}.group-label{margin:16px 0 5px;color:#333}.timeline-row{padding:7px 0;break-inside:avoid}.timeline-row .desc,.timeline-row .date{font-size:10pt}.timeline-row p{margin:4px 0}.page-intro{margin-bottom:8px}a{color:#111}p{margin:5px 0}h2,h3{break-after:avoid}}
