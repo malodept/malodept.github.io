@@ -35,7 +35,7 @@ main {min-height:300px;}
 .work-note {font-size:14px; color:var(--secondary); line-height:1.6; margin:0 0 5px;}
 .work-meta {font-size:12px; color:var(--muted); line-height:1.6; margin:0 0 5px;}
 .work-links {font-size:12.5px; margin-top:7px;}
-.work-links a+a:before {content:'·'; padding:0 8px; color:#aeb5ba;}
+.work-links a+a {margin-left:14px;}
 .home-footnote {padding-top:12px;color:#626d73;font-size:13px;max-width:620px}
 .page-intro {max-width:700px; margin:0 0 26px;}
 .page-title {font:normal 32px/1.25 Georgia,'Times New Roman',serif; letter-spacing:-.023em; margin:0 0 14px;}
@@ -60,7 +60,7 @@ figure {margin:27px 0;}
 figure img {width:100%;height:auto;display:block;border:1px solid #e4e8eb;}
 figcaption {font-size:12px;color:var(--muted);line-height:1.5;margin-top:7px;}
 .project-links {font-size:14px;margin-top:24px;}
-.project-links a+a:before {content:'·';color:#adb4bb;padding:0 9px;}
+.project-links a+a {margin-left:16px;}
 .site-footer {border-top:1px solid var(--line); margin:63px 0 25px;padding-top:15px;display:flex;justify-content:space-between;gap:18px;color:#7b8287;font-size:12.5px;}
 .site-footer a {color:#6c7b8b;}
 @media(min-width:800px) {.home-page .intro-copy {padding-top:7px;}}
@@ -178,3 +178,6 @@ figcaption {font-size:12px;color:var(--muted);line-height:1.5;margin-top:7px;}
 .project-insight{padding:15px 17px;border-top:2px solid #8cb4c7;background:#f5f8fa;height:100%}.project-insight strong{font-size:14px;color:#234b64}.project-body .project-insight p{font-size:14px;line-height:1.6;margin:6px 0 0}
 .project-body h2[id]{scroll-margin-top:20px}
 @media(max-width:520px){.project-pair{grid-template-columns:1fr}.project-teaser{margin:18px 0 24px}.project-body .project-lead{font-size:16px}.project-body .project-section h2{font-size:22px}}
+
+/* Plain academic project typography. */
+.profile-links a+a,.site-footer span:last-child a+a{margin-left:14px}.project-teaser{margin:22px 0 28px}.project-teaser figcaption{font-size:13px;color:#555;line-height:1.55}.project-jump{border:0;padding:0;margin:18px 0 22px;gap:8px 18px}.project-body .project-section h2{font:normal 21px/1.35 Georgia,serif;border:0;padding:0;margin:29px 0 12px}.project-pair{display:block;margin:12px 0}.project-insight{padding:0;background:none;border:0;height:auto;margin:0 0 12px}.project-insight strong{color:inherit}.project-body .project-insight p{font-size:15px;margin:3px 0 0;line-height:1.7}
