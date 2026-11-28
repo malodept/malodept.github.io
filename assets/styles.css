@@ -167,3 +167,14 @@ figcaption {font-size:12px;color:var(--muted);line-height:1.5;margin-top:7px;}
 .data-table tbody th{font-weight:500}
 .research-code{white-space:pre;overflow-x:auto;background:#f5f7f8;border:1px solid var(--line);padding:13px 16px;font:12px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace}
 @media(max-width:490px){.data-table{font-size:12px}.data-table th,.data-table td{padding:6px 8px}.research-figure figcaption{font-size:12px}}
+
+/* Research project presentation */
+.project-body .project-lead{font-size:17px;line-height:1.72;color:#344854}
+.project-jump{display:flex;flex-wrap:wrap;gap:8px 22px;border-block:1px solid #e1e7eb;padding:11px 0;margin:20px 0 24px;font-size:13px}
+.project-teaser{margin:24px 0 31px;width:100%}.project-teaser svg{display:block;width:100%;height:auto}.project-teaser img{width:100%;height:auto}
+.project-teaser figcaption{font-size:12.5px;line-height:1.6;color:var(--secondary);margin-top:10px}
+.project-body .project-section{margin:35px 0;scroll-margin-top:20px}.project-body .project-section h2{font-size:24px;border-bottom:1px solid #e4e9ed;padding-bottom:9px;margin-bottom:15px}
+.project-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.project-insight{padding:15px 17px;border-top:2px solid #8cb4c7;background:#f5f8fa;height:100%}.project-insight strong{font-size:14px;color:#234b64}.project-body .project-insight p{font-size:14px;line-height:1.6;margin:6px 0 0}
+.project-body h2[id]{scroll-margin-top:20px}
+@media(max-width:520px){.project-pair{grid-template-columns:1fr}.project-teaser{margin:18px 0 24px}.project-body .project-lead{font-size:16px}.project-body .project-section h2{font-size:22px}}
